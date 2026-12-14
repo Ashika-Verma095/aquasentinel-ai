@@ -55,6 +55,9 @@ function MapIllustration() {
 
 export default function App() {
   const [slide, setSlide] = useState(2);
+  const [page, setPage] = useState<"home" | "explore">("home");
+  const [locationSearch, setLocationSearch] = useState("");
+  const [selectedWard, setSelectedWard] = useState("all");
   const [dark, setDark] = useState(false);
   const [mobileMenu, setMobileMenu] = useState(false);
   const [origin, setOrigin] = useState("");
@@ -64,13 +67,15 @@ export default function App() {
   const active = slides[slide];
 
   const scrollTo = (id: string) => { document.getElementById(id)?.scrollIntoView({ behavior: "smooth" }); setMobileMenu(false); };
+  const openExplore = () => { setPage("explore"); setMobileMenu(false); window.scrollTo({ top: 0, behavior: "smooth" }); };
+  const goHome = () => { setPage("home"); setMobileMenu(false); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
   return <div className={dark ? "site dark" : "site"}>
     <header className="site-header">
-      <a className="wordmark" href="#home" aria-label="AquaSentinel AI home"><span className="logo-mark"><Waves size={23}/></span><span className="wordmark-copy"><strong>AquaSentinel</strong><small>URBAN FLOOD INTELLIGENCE</small></span></a>
+      <a className="wordmark" href="#home" onClick={(e)=>{e.preventDefault();goHome();}} aria-label="AquaSentinel AI home"><span className="logo-mark"><Waves size={23}/></span><span className="wordmark-copy"><strong>AquaSentinel</strong><small>URBAN FLOOD INTELLIGENCE</small></span></a>
       <button className="mobile-nav-toggle" onClick={() => setMobileMenu(!mobileMenu)} aria-label="Toggle navigation">{mobileMenu ? <X/> : <Menu/>}</button>
       <nav className={mobileMenu ? "main-nav nav-open" : "main-nav"}>
-        <button onClick={() => scrollTo("explore")}>Explore</button>
+        <button className={page==="explore"?"active-nav":""} onClick={openExplore}>Explore</button>
         <button onClick={() => scrollTo("alerts")}>Smart Alerts</button>
         <button onClick={() => scrollTo("about")}>About</button>
       </nav>
@@ -81,13 +86,26 @@ export default function App() {
       </div>
     </header>
 
-    <main id="home">
+    <main id={page==="home"?"home":"explore-page"}>
+      {page==="explore" ? <section className="explore-page-shell page-width">
+        <div className="explore-topline"><div className="eyebrow">AQUASENTINEL AI <span className="crumb-dot">/</span> BENGALURU</div><button className="back-home" onClick={goHome}><ArrowLeft size={16}/> Back to Home</button></div>
+        <div className="explore-heading"><div className="eyebrow">LOCATION DIRECTORY</div><h1>Flood-vulnerable <em>locations.</em></h1><p>Search Bengaluru’s mapped flood-vulnerability inventory by location, ward or zone. These are reference locations—not confirmed active flood incidents or road closures.</p></div>
+        <div className="explore-filter-card">
+          <label className="explore-search-field"><span>Search locations</span><div className="explore-input-wrap"><MapPin size={18}/><input value={locationSearch} onChange={e=>setLocationSearch(e.target.value)} placeholder="Search by location, ward or zone"/></div></label>
+          <label className="explore-ward-field"><span>Ward</span><select value={selectedWard} onChange={e=>setSelectedWard(e.target.value)}><option value="all">All wards</option></select></label>
+          <div className="explore-count"><strong>0</strong><span>of 0 locations</span></div>
+          {(locationSearch || selectedWard!=="all")&&<button className="clear-filters" onClick={()=>{setLocationSearch("");setSelectedWard("all");}}>Clear filters</button>}
+        </div>
+        <div className="inventory-status-card" role="status"><div className="inventory-status-icon"><CloudDrizzle size={21}/></div><div className="inventory-status-copy"><strong>Location inventory is temporarily unavailable</strong><p>We couldn’t load the Bengaluru location data (server error 500). Your search is ready, but results will appear once the inventory service is back online.</p><button onClick={()=>window.location.reload()} className="retry-inventory"><ArrowUpRight size={15}/> Retry loading inventory</button></div></div>
+        <div className="explore-help"><ShieldCheck size={17}/><p><strong>How to read this directory</strong><span>Vulnerability inventory identifies places that may need attention. It does not confirm flooding now, and an empty result does not mean an area is safe.</span></p></div>
+      </section> : <>
+
       <section className="hero-section page-width">
         <div className="hero-copy">
           <div className="eyebrow"><i/> {active.eyebrow}</div>
           <h1>{active.line1}<br/>{active.line2}<br/>{active.line3}<br/><em>{active.accent}</em></h1>
           <p>{active.copy}</p>
-          <div className="hero-actions"><button className="primary-button" onClick={() => scrollTo("explore")}>Explore flood locations <ArrowRight size={18}/></button><button className="secondary-button" onClick={() => scrollTo("about")}>How it works <ArrowDownRight size={17}/></button></div>
+          <div className="hero-actions"><button className="primary-button" onClick={openExplore}>Explore flood locations <ArrowRight size={18}/></button><button className="secondary-button" onClick={() => scrollTo("about")}>How it works <ArrowDownRight size={17}/></button></div>
           <div className="hero-rule"/>
           <div className="hero-footnote"><span>01</span><span>BUILT FOR BENGALURU</span><span>·</span><span>DECISION SUPPORT, NOT AN EMERGENCY SERVICE</span></div>
         </div>
@@ -140,6 +158,7 @@ export default function App() {
         </div>
         <div className="disclaimer-strip"><ShieldCheck size={17}/><span><strong>Decision support, not an emergency service.</strong> Model predictions require validation. Inventory locations are not current flood reports, and route candidates cannot confirm road safety.</span></div>
       </section>
+      </>}
     </main>
 
     <footer className="site-footer page-width">
