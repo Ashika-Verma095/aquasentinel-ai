@@ -44,3 +44,25 @@ The current interface is a frontend prototype. The map is illustrative; the weat
 - Connect route comparison and destination assessment
 - Add verified incident reporting and alert workflows
 - Integrate a validated ML prediction service
+
+
+## Backend
+
+The backend is a separate FastAPI service in `backend/`. It is being rebuilt independently for the Bengaluru-first product.
+
+### Start the API locally
+
+```bash
+cd backend
+python -m venv .venv
+# Windows PowerShell: .venv\\Scripts\\Activate.ps1
+# macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+- API docs: http://localhost:8000/docs
+- Health: http://localhost:8000/api/v1/health
+- Backend setup and architecture: [backend/README.md](backend/README.md)
+
+The current backend commit provides configuration and a health endpoint only. Weather, GIS, inventory, routing, database and ML services are planned and are not yet connected.
