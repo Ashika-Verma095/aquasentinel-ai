@@ -1,21 +1,26 @@
-# Bengaluru source data intake
+# Bengaluru flood inventory — BBMP source
 
-No location data is bundled in this directory yet. Do not add manually invented points or treat historical vulnerability points as current incidents.
+**Selected source:** BBMP Flooding Locations in Bengaluru Urban, distributed through OpenCity. The catalogue identifies BBMP as publisher/organization and KSRSAC as source. It lists three KML resources and labels the licence Public Domain.
 
-## Candidate public sources to review and import
+Catalogue: https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban
 
-1. **OpenCity / BBMP — Flooding Locations in Bengaluru Urban**: dataset listing describes common flooding points and exposes KML resources for BBMP vulnerable locations, flood-prone locations and low-lying areas. Listing metadata identifies BBMP as publisher and describes the license as Public Domain. Review the actual resource metadata and contents before import.
-   - https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban
-2. **OpenCity — GBA Wards Delimitation 2025**: candidate ward-boundary source. Confirm corporation coverage, official status, fields and license before using ward joins.
-   - https://data.opencity.in/
-3. **KSNDMC / Bengaluru Urban Flood Model**: official context describes a city flood model using rain gauges, weather stations and water-level sensors, plus Bengaluru Megha Sandesha and Varunamitra dissemination. This is a potential future forecast/observation integration, not a substitute for an accessible bulk incident feed.
-   - https://sites.google.com/site/urbanfloodmodelbangalore/out-reach/flood-app-and-website
+## Selected resources
+- Map of Locations Vulnerable to Flooding in Bengaluru — point locations identified as vulnerable by BBMP.
+- Flood Prone Locations Map — resource ID d90fe768-caba-4c6e-b6b5-a75acd5e88a9.
+- BBMP Low Lying Areas — resource ID 62ceac3b-f6e2-4dd1-ae9f-be80b1f2fda8.
 
-## Intake requirements
+Resource pages:
+- https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban/resource/d90fe768-caba-4c6e-b6b5-a75acd5e88a9
+- https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban/resource/62ceac3b-f6e2-4dd1-ae9f-be80b1f2fda8
 
-- Preserve original source file and source metadata.
-- Record publisher, dataset title, source URL, license, publication/update date and retrieval timestamp.
-- Keep vulnerability inventory, historical flood observations, forecast output and verified current incidents in separate tables/layers.
-- Validate coordinate reference system, geometry validity, duplicate points and city boundary.
-- Preserve original attributes; do not infer a ward unless a reviewed ward polygon join is available.
-- Do not label any static inventory feature as an active flood event.
+## Import
+1. Download each original KML from its resource page into data/raw/ without editing it.
+2. Record download date, displayed publisher, source and licence.
+3. Run from backend/:
+   python scripts/import_bbmp_kml.py data/raw/bbmp-low-lying-areas.kml --layer bbmp_low_lying_areas --output data/processed/bbmp_low_lying_areas.geojson
+   python scripts/import_bbmp_kml.py data/raw/bbmp-flood-prone.kml --layer bbmp_flood_prone --output data/processed/bbmp_flood_prone.geojson
+4. Review feature counts, geometry types, coordinate ranges, duplicates and spatial extent before database import.
+
+Keep point vulnerability markers, flood-prone polygons and low-lying polygons as distinct layers. These are reference vulnerability data, not live flood reports. Do not derive ML training labels from these layers alone or assign wards without a separately reviewed ward-boundary join.
+
+No KML source files have been committed yet. The importer is ready; the API remains unavailable until source files are downloaded, inspected and imported.
