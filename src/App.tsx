@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
+import type { LucideIcon } from "lucide-react";
 import {
   Activity, AlertTriangle, ArrowDownRight, ArrowUpRight, Bell, ChevronDown,
   CloudRain, Compass, Droplets, ExternalLink, LayoutDashboard, MapPin,
@@ -7,7 +8,7 @@ import {
 
 type Page = "Overview" | "Explore" | "Smart Routes" | "Alerts";
 
-const navItems: { label: Page; icon: typeof LayoutDashboard }[] = [
+const navItems: { label: Page; icon: LucideIcon }[] = [
   { label: "Overview", icon: LayoutDashboard },
   { label: "Explore", icon: Compass },
   { label: "Smart Routes", icon: Navigation },
@@ -72,7 +73,7 @@ function App() {
   );
 }
 
-function PageHeading({ eyebrow, title, description, action }: { eyebrow: string; title: string; description: string; action?: React.ReactNode }) {
+function PageHeading({ eyebrow, title, description, action }: { eyebrow: string; title: string; description: string; action?: ReactNode }) {
   return <div className="page-heading"><div><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p>{description}</p></div>{action && <div className="heading-action">{action}</div>}</div>;
 }
 
@@ -120,7 +121,7 @@ function Overview({ onNavigate }: { onNavigate: (page: Page) => void }) {
   </>;
 }
 
-function Metric({ icon: Icon, label, value, note, tone }: { icon: typeof Activity; label: string; value: string; note: string; tone: string }) {
+function Metric({ icon: Icon, label, value, note, tone }: { icon: LucideIcon; label: string; value: string; note: string; tone: string }) {
   return <div className="metric-card"><div className="metric-top"><span>{label}</span><div className={`metric-icon ${tone}`}><Icon size={18}/></div></div><div className="metric-value">{value}</div><div className="metric-note">{note}</div></div>;
 }
 function Readiness({ label, status, good }: { label: string; status: string; good?: boolean }) {
