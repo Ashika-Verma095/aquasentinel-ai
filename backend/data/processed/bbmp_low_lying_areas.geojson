@@ -1,0 +1,2695 @@
+{
+  "type": "FeatureCollection",
+  "name": "bbmp_low_lying_areas",
+  "source": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5593241390377,
+          13.0715371271425
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 1,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Gurudarshan Layout,Near Doddabommasandra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5730246337936,
+          13.0520729036575
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 2,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Devi Nagara"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.573363637155,
+          13.0552790788261
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 3,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "JRD Tata Nagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5739608091609,
+          13.0486685553505
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 4,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Bhadrappa Layout, Nagashettihalli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5792967997007,
+          13.0923268027641
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 5,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Someshwara Nagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5824405738244,
+          13.0935430976927
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 6,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "EWS working colony 3rd stage"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5689946485051,
+          13.107284706071
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 7,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Attur, Near Dairy Circle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.576471832231,
+          13.05400991038
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 8,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Balaji Layout, Near Tata Nagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6051141303453,
+          13.1036621250704
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 9,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Shankrappa Layout,MAruthi nagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6048096524019,
+          13.0484853586708
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 10,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Kempapura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6153719042868,
+          13.0513188409369
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 11,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Mariyanna Palya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6346562236285,
+          13.0558438602303
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 12,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Telecom layout,Ashwathnagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5408666666729,
+          12.9908666662383
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 13,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Sanguruvanahalli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5525326297742,
+          12.9813991521908
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 14,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "8TH CROSS 6TH BLOCK SANKARAPPA GARDEN ,RAJAJINAGAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.566054909962,
+          12.9684298800879
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 15,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BHAKSHI GARDEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5588053181909,
+          13.0282233491054
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 16,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SANJEEVAPPA GARDEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5687506218599,
+          12.9670968958218
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 17,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "NAGANNA NAGAR,NEAR BINNIY MILL ROAD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5415463996097,
+          13.0196048115791
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 18,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KANTEERAVA NAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5578611429665,
+          13.0226867408992
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 19,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KAMALANAGAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5555462012644,
+          12.9787048562282
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 20,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "12th  cross gubbanalayout industrial area"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5263786003369,
+          12.9507786914149
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 21,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SARVABHOUMA NAGAR-WARD NO 131 NAYANDHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5477410304143,
+          12.9913230396652
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 22,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "14TH CROSS P&T COLONY,CHOLARPALYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5435531792751,
+          12.9929410729399
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 23,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "1ST MAIN 8TH CROSS N.R.GARDEN,CHOLARPALYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5313868890026,
+          13.014326605879
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 24,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "MUDALPALYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.530223812323,
+          12.9654374195325
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 25,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "METRO LAYOUT-WARD NO 131,NEAR NAYANDHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6031109926665,
+          12.9269520831511
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 26,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "bismillanagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5475717608872,
+          12.9563239937434
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 27,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "rudrappa garden"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5468931526243,
+          12.9526248968046
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 28,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "samrudhinagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5598718344172,
+          12.8966741990632
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 29,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "silkboardjunction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5263786003369,
+          12.9507786914149
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 30,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SARVABHOUMA NAGAR-WARD NO 131 NAYANDHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6159962568356,
+          12.9155182467913
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 31,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SOMESHWARA COLONY NEAR SILK BOARD JUNCTION"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.628961332382,
+          12.9178430901315
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 32,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "MARUTHI NAGAR, SANKRAPPA LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5965047621556,
+          12.9487522566802
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 33,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "VENKATAREDDY NAGAR,SIDDAPURA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5422852024616,
+          12.9531080573237
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 34,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "VITTALA NAGAR , NEAR KEMPEGOWDANAGAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.538395591297,
+          12.9554968119099
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 35,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "MARUTHI NAGARA ,NEAR BAPUJI NAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5353843832805,
+          12.9475113405221
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 36,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "RANGANATHA LAYOUT,BHEL CIRCLE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5979684702579,
+          12.9485943903588
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 37,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "PWD QUARTERS NEAR WISLSON GARDEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6291898267498,
+          12.9405389984356
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 38,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "ASHWINI LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6272964099633,
+          12.9431092534146
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 39,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "EJIPURA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6146833451546,
+          12.9490792579336
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 40,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "LAKSHMAN RAO NAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.499259070136,
+          12.9592538035114
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 41,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Kengunta,Near Mallathalli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4941712244285,
+          12.9574379990271
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 42,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Sri Hari layout"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4886975317529,
+          12.9560321588592
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 43,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Near Vidyanikethan School"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5148894417433,
+          12.9647878349789
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 44,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Vinayaka Layout,Near Nagarabhavi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4885216619697,
+          12.9131382566425
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 45,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Bandemata-Near Kengeri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5089051560258,
+          12.9276328453853
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 46,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Janapriya Apartments,Near Rajarajeshwari Temple"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5094453240125,
+          12.9304723356581
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 47,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Kenchenahalli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5190201065997,
+          12.9204643601057
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 48,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Shivanna Layout,Near Halagevaddarahalli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5545798971634,
+          13.0346251587191
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 49,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BRINDAVAN NAGAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4905174317657,
+          13.0445656358456
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 50,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "CHICKKABIDRIKAL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4819589559286,
+          12.9886740252605
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 51,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "ANJANA NAGARA ,NEAR ANJANEYA TEMPLE (WARD NO 72)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5042014204633,
+          12.9893216008603
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 52,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BYRAVESHWARA NAGARA , HAGGANAHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5269523740393,
+          13.0097106932318
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 53,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "CHOWDESHWARINAGAR,RAJIV GANDHI CIRCLE ,LAGGERE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4919584197319,
+          13.0099364369115
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 54,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KALIKA NAGARA MAIN ROAD (WARD NO 41)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5120418872617,
+          12.9859703230919
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 55,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KOTTIGEPALYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4938813384294,
+          13.0415863390777
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 56,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "RUKMINI NAGARA NEAR MAGADI ROAD (WARD NO 73)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4951423539782,
+          13.0067812943811
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 57,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SHIVANANDANAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68690014911,
+          12.9678401398011
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 58,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KALLAPA LAYOUT NEAR BASAVANAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6862077155083,
+          12.9604936418399
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 59,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "TALA KAVERI LAYOUT NEAR HAL AIRPORT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7030290587202,
+          12.948995700582
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 60,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SJR DENTAL COLLEGE MAIN ROAD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7559353478791,
+          12.9713155689837
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 61,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "GANDHIPURAM NEAR WHITE FIELD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6755986418536,
+          12.9900814783436
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 62,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "UDAYANAGARA NEAR A NARAYANPURA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6688288350888,
+          12.9914150366501
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 63,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "PAI LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6855870790913,
+          12.9853658544149
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 64,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "CHINAPPA LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7194865485595,
+          12.9866177680058
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 65,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "GARUDACHARPLAYA BASAVANAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7350766808123,
+          12.9749466444273
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 66,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "PASTTANDUR AGRAHARA NEAR ITPL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7541586165213,
+          13.0015538942678
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 67,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SAI BABA ASHRAM KADUGODI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7590733023577,
+          12.9988285462643
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 68,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "PATTALAMMA LAYOUT NEAR KADUGODI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7631919179187,
+          12.9970066317567
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 69,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SIDDHARTHA LAYOUT KADUGODI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7199022142409,
+          13.023151384561
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 70,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "TRIVENI NAGAR NEAR KR PURAM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7065480462501,
+          13.0053442229902
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 71,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KRISHNANAGARA , NEAR CHIKKADEVSANDRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7066730094247,
+          13.0142993398719
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 72,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "VINAYAKA LAYOUT NEAR BASAVANAPURA MAIN ROAD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6659831346454,
+          13.0172434237938
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 73,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "HOYSALANAGARA KR PURA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6758085923833,
+          13.0115014743169
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 74,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "RR LAYOUT  NEAR VIJNANAPURA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6866487764669,
+          13.0151964152723
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 75,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "DR AMBEDKAR NAGAR NEAR VIJNANAPURA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6808290469289,
+          12.9803526268145
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 76,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "ABBAREDDY LAYOUT ,VIJNANA NAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6443741089786,
+          13.040109608308
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 77,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Vaddara palya, Near Hennur Bande"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5079819461216,
+          13.0429792423788
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 78,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BHUVANESHWARI NAGARA WARD NO 15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5030166638335,
+          13.0642508306955
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 79,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BAGALKUNTE( L NARSIMHAYA LAYOUT)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5106455509689,
+          13.0451117355453
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 80,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KEMPEGOWDANAGAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5021422802449,
+          13.0336315289934
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 81,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "NELEGADARANAHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5058579547525,
+          13.0260111585721
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 82,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SHIVAPURA KERE NEAR NTTF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6134973249953,
+          13.0228208475321
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 84,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SHAMPURA SLUM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.619731194629,
+          13.0197394058802
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 85,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BASAVANNA NAGARA NEAR KADUGODANAHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6287575718124,
+          13.0099472299161
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 86,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "THAMMANA LAYOUT NEAR LINGARAJAPURA,"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6010257257137,
+          13.0070649025176
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 87,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "MUNIREDDY PALYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6025996341993,
+          13.0029676087343
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 88,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "CHINAPPA GARDEN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6405022618689,
+          12.9880986194854
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 89,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "AMBEDKAR NAGAR NEAR BYAPPANAHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6406788155904,
+          12.9843178984092
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 90,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BANDAPPA COLONY , NEAR NEW BYAPPANAHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6266700833542,
+          12.9732903758183
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 91,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "CAMBRIDGE LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6114142619749,
+          12.9879213450881
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 92,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BHARATHI NAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6012056646917,
+          12.9892315908177
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 93,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "RAJIV GANDHI COLONY ,NEAR QUEENS ROAD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6559917414575,
+          12.9561352291091
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 94,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "MURUGESHPALYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.63672590623,
+          12.9362383124114
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 95,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SRINIVAGILU TANK BED LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5995507450686,
+          12.9564860857783
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 96,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SHANTHI NAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5922263953977,
+          12.9729386784169
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 97,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SAMPANGI RAMA NAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6037671559015,
+          13.0338719413767
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 98,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SEETHAPPA LAYOUT NEAR RABINDRANATH TAGORE LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6038238812386,
+          12.9926509102014
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 99,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BAMBOO BAZAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5944385482952,
+          13.0131255526489
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 100,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "munireddypalya anekappa block"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5711870842795,
+          13.0311184601201
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 101,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SHANKAR NAGAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6150247006031,
+          13.0336836305647
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 102,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Govindapura,Nesar Nagavara"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5697855769244,
+          12.9058296131737
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 103,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "ILLIYAS NAGAR KUMARSWAMY LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6284697894838,
+          12.8989336873366
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 104,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "MUNISUBBAREDDY LAYOUT HONGASANDRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6281468991609,
+          12.892686607447
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 105,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "AMBEDKAR COLONY NEAR HONGASANDRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6269561383418,
+          12.887502662661
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 106,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "MICO LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6243630245224,
+          12.8875862464811
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 107,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "ROYQAL MERIDIAN LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6290511776546,
+          12.8820505434111
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 108,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "VISHWA PRIYA NAGARA NEAR BEGUR MAIN RAOD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.624941297316,
+          12.8764046160013
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 109,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BEGUR KERE AREA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6395408230583,
+          12.8698824764384
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 110,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "SUBASH NAGARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.637980096622,
+          12.8944407153102
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 111,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "GARVE BHAVI PALYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6611585673198,
+          12.880294295714
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 112,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "PARAPPAN AGRAHARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6603268039859,
+          12.8736972746511
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 113,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "G K LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6575038153887,
+          12.8894267732205
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 114,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KUDLU VILLAGE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6423639181386,
+          12.8885118028988
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 115,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "B.T.R GARDEN LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.631708269581,
+          12.89072551613
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 116,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "RAGHAVENDRA SLUM NEAR LAKSHMI LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6371421706667,
+          12.905056828351
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 117,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "MUNIREDDY LAYOUT NEAR MANGAMMNAPALYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6042850230189,
+          12.8833498614989
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 118,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "VYSHYA BANK COLONY NEAR AREKERE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.605805171246,
+          12.8778216573113
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 119,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "KRISHNA LAYOUT NEAR HULIMAVU KERE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5914921841584,
+          12.8578442680614
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 120,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "BDA LAYOUT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5849201458667,
+          12.9011915440869
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 121,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "PUTTENHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5866124577705,
+          12.901838949215
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 122,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "ASHTA LAKSHMI LAYOUT ,PUTTENHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5703904084562,
+          12.8863083535853
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 123,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "GANAPATHPURA NEAR CHUNCHANGHATTA MAIN RAOD"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5752011006453,
+          12.8832966341697
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 124,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "HARI NAGAR NEAR KONANKUNTTE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5538648525391,
+          12.9026252348706
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 125,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "VITTAL NAGAR NEAR ISRO LAYOUT,UTTARAHALLI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5450093250347,
+          12.9178341662909
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 126,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "sanjaynagar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5712721864802,
+          12.9056508417207
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 127,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Yelechenahalli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5717608637709,
+          12.9024803332078
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 128,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Kanakanagar-Near kumaraswamylayout"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5457117499136,
+          12.9033576655262
+        ]
+      },
+      "properties": {
+        "source_layer": "bbmp_low_lying_areas",
+        "source_name": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban",
+        "source_dataset_url": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+        "source_file": "bbmp-low-lying-areas.kml",
+        "source_feature_index": 129,
+        "data_status": "public_dataset",
+        "record_type": "vulnerability_inventory",
+        "retrieved_at": "2026-12-14T15:30:14.681407+00:00",
+        "name": "Dorakere"
+      }
+    }
+  ]
+}

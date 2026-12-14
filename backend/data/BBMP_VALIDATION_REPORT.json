@@ -1,0 +1,43 @@
+{
+  "source": "BBMP / KSRSAC Flooding Locations in Bengaluru Urban via OpenCity",
+  "catalogue": "https://data.opencity.in/dataset/flooding-locations-in-bengaluru-urban",
+  "validation_notes": [
+    "Both uploaded KML files were parsed locally.",
+    "All valid geometries in these two files are Point geometries.",
+    "A coarse Bengaluru screening box (longitude 77.3\u201377.9; latitude 12.7\u201313.2) was used as a sanity check, not an official boundary.",
+    "Repeated names were retained because name equality alone does not establish duplicate locations.",
+    "One low-lying-area placemark with NaN coordinates was excluded; see the skipped-record JSON.",
+    "These are vulnerability-inventory locations, not live flood incidents."
+  ],
+  "datasets": [
+    {
+      "original_file": "bbmp-low-lying-areas.kml",
+      "placemarks_in_source": 129,
+      "valid_features": 128,
+      "excluded": 1,
+      "excluded_record": "Placemark 83: KARAMCHAND LAYOUT NEAR KARIYANNA PALYA \u2014 NaN coordinate",
+      "geometry": "Point",
+      "bounds_lon_lat": [
+        77.4819589559286,
+        12.8578442680614,
+        77.7631919179187,
+        13.107284706071
+      ],
+      "duplicate_exact_coordinate": "SARVABHOUMA NAGAR-WARD NO 131 NAYANDHALLI appears twice at the same coordinate; both source records retained pending review."
+    },
+    {
+      "original_file": "bbmp-flood-prone.kml",
+      "placemarks_in_source": 70,
+      "valid_features": 70,
+      "excluded": 0,
+      "geometry": "Point",
+      "bounds_lon_lat": [
+        77.4827357145787,
+        12.8709701779312,
+        77.6822640125691,
+        13.0484082909097
+      ],
+      "repeated_names": "Binny Mill Tank Area, Kamakshipalya Tank Slum Area and NGV to HSR Layout each occur twice; no exact duplicate coordinates found."
+    }
+  ]
+}
