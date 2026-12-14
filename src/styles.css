@@ -75,3 +75,57 @@
  .immediate-danger strong{font-size:14px}
  .immediate-danger span{font-size:13px}
 }
+
+
+/* Dedicated Explore locations page */
+.active-nav{color:var(--mint-dark)!important}
+.explore-page-shell{min-height:calc(100vh - 78px);padding:46px 0 90px}
+.explore-topline{display:flex;align-items:center;justify-content:space-between;padding-bottom:27px;border-bottom:1px solid var(--line)}
+.explore-topline .eyebrow{font-size:10px;letter-spacing:1.5px}
+.crumb-dot{color:var(--mint-dark);padding:0 5px}
+.back-home{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:7px;background:var(--white);color:var(--muted);padding:10px 13px;font-size:11px;font-weight:600}
+.back-home:hover{border-color:var(--mint);color:var(--ink)}
+.explore-heading{padding:42px 0 30px}
+.explore-heading .eyebrow{margin-bottom:12px}
+.explore-heading h1{font:400 clamp(42px,5.2vw,68px)/1.05 'DM Serif Display',serif;letter-spacing:-1.7px;color:var(--ink);margin:0}
+.explore-heading h1 em{font-style:normal;color:var(--mint)}
+.explore-heading>p{font-size:14px;line-height:1.8;color:var(--muted);max-width:760px;margin:16px 0 0}
+.explore-filter-card{display:grid;grid-template-columns:minmax(250px,1fr) minmax(180px,260px) auto;gap:17px;align-items:end;background:var(--white);border:1px solid var(--line);border-radius:9px;padding:20px;margin-top:8px;box-shadow:0 8px 25px #203c3406}
+.explore-filter-card label{display:grid;gap:8px;color:var(--muted);font-size:11px;font-weight:600}
+.explore-input-wrap{height:49px;display:flex;align-items:center;gap:11px;border:1px solid #cbd8d0;border-radius:6px;padding:0 13px;color:#83a99b}
+.explore-input-wrap:focus-within{border-color:#438b76;box-shadow:0 0 0 3px #75b7a51e}
+.explore-input-wrap input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font-size:13px}
+.explore-input-wrap input::placeholder{color:#9aa9a1}
+.explore-ward-field select{height:49px;border:1px solid #cbd8d0;border-radius:6px;padding:0 13px;background:var(--white);color:var(--ink);font-size:13px;outline:0}
+.explore-ward-field select:focus{border-color:#438b76;box-shadow:0 0 0 3px #75b7a51e}
+.explore-count{height:49px;display:flex;align-items:center;gap:5px;padding:0 2px;white-space:nowrap;color:var(--muted);font-size:11px}
+.explore-count strong{font-size:17px;color:var(--ink)}
+.clear-filters{grid-column:1/-1;justify-self:start;border:0;background:transparent;color:#3b806b;font-size:11px;font-weight:700;padding:2px 0}
+.inventory-status-card{display:flex;align-items:flex-start;gap:15px;border:1px solid #e0d6c9;background:#fffdf9;border-radius:9px;padding:21px;margin-top:17px}
+.inventory-status-icon{width:42px;height:42px;flex-shrink:0;display:grid;place-items:center;border-radius:10px;background:#f5eee4;color:#a57c4c}
+.inventory-status-copy{flex:1}
+.inventory-status-copy>strong{font-size:14px;color:#46594f;display:block;margin:1px 0 5px}
+.inventory-status-copy>p{font-size:12px;line-height:1.65;color:#78857d;margin:0;max-width:750px}
+.retry-inventory{display:inline-flex;align-items:center;gap:7px;margin-top:13px;padding:8px 11px;border:1px solid #cbd9d0;border-radius:6px;background:#f4f8f5;color:#3c6b58;font-size:10px;font-weight:700}
+.retry-inventory:hover{background:#eaf4ed}
+.explore-help{display:flex;align-items:flex-start;gap:12px;margin-top:18px;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:#edf5f0;color:#4c7463}
+.explore-help>svg{flex-shrink:0;margin-top:1px}
+.explore-help p{display:grid;gap:4px;margin:0}
+.explore-help strong{font-size:11px;color:#355747}
+.explore-help span{font-size:11px;line-height:1.6;color:#698176}
+@media(max-width:760px){
+ .explore-page-shell{min-height:calc(100vh - 70px);padding:28px 0 60px}
+ .explore-topline{padding-bottom:18px}
+ .explore-heading{padding:30px 0 22px}
+ .explore-heading h1{font-size:clamp(39px,10vw,54px)}
+ .explore-heading>p{font-size:12px;margin-top:11px}
+ .explore-filter-card{grid-template-columns:1fr;gap:14px;padding:15px}
+ .explore-count{height:auto;padding-top:2px}
+ .clear-filters{grid-column:auto}
+ .inventory-status-card{padding:15px;gap:11px}
+ .inventory-status-icon{width:36px;height:36px}
+ .inventory-status-copy>strong{font-size:13px}
+ .inventory-status-copy>p{font-size:11px}
+ .explore-help{padding:13px}
+ .explore-help span{font-size:10px}
+}
