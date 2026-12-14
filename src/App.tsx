@@ -25,7 +25,7 @@ function FloodIllustration() {
     <circle cx="590" cy="90" r="48" fill="#fff9df" opacity=".65"/>
     <path d="M0 240 Q120 190 240 230 T480 210 T760 220 V490 H0Z" fill="#759778"/>
     <path d="M0 285 Q150 250 280 280 T520 260 T760 280 V490 H0Z" fill="url(#land)"/>
-    <g fill="#315d49"><circle cx="65" cy="220" r="56"/><circle cx="115" cy="215" r="44"/><circle cx="680" cy="205" r="68"/><circle cx="730" cy="235" r="58"/><circle cx="540" cy="218" r="36/></g>
+    <g fill="#315d49"><circle cx="65" cy="220" r="56"/><circle cx="115" cy="215" r="44"/><circle cx="680" cy="205" r="68"/><circle cx="730" cy="235" r="58"/><circle cx="540" cy="218" r="36"/></g>
     <g fill="#e9e5d5" stroke="#a7a99a" strokeWidth="3"><path d="M255 190 350 130 450 190 V330 H255Z"/><path d="M365 215 445 165 520 215 V340 H365Z" fill="#e6e4d9"/><path d="M90 250 150 210 210 250 V335 H90Z" fill="#d9d7c9"/></g>
     <g fill="#8e9c98"><rect x="280" y="220" width="22" height="32"/><rect x="322" y="220" width="22" height="32"/><rect x="390" y="245" width="24" height="34"/><rect x="438" y="245" width="24" height="34"/><rect x="115" y="272" width="20" height="26"/><rect x="165" y="272" width="20" height="26"/></g>
     <path d="M0 340 Q100 305 190 345 T370 350 T560 330 T760 355 V490 H0Z" fill="url(#water)"/>
