@@ -1,139 +1,152 @@
-import { useState, type ReactNode } from "react";
-import type { LucideIcon } from "lucide-react";
+import { useState } from "react";
 import {
-  Activity, AlertTriangle, ArrowDownRight, ArrowUpRight, Bell, ChevronDown,
-  CloudRain, Compass, Droplets, ExternalLink, LayoutDashboard, MapPin,
-  Menu, Navigation, Search, ShieldCheck, Siren, Waves, Wind, X
+  ArrowDownRight, ArrowLeft, ArrowRight, ArrowUpRight, Bell, CarFront,
+  Check, ChevronDown, ChevronLeft, ChevronRight, CloudDrizzle, Compass,
+  Droplets, ExternalLink, MapPin, Menu, Navigation, ShieldAlert, ShieldCheck,
+  Waves, Wind, X
 } from "lucide-react";
 
-type Page = "Overview" | "Explore" | "Smart Routes" | "Alerts";
-
-const navItems: { label: Page; icon: LucideIcon }[] = [
-  { label: "Overview", icon: LayoutDashboard },
-  { label: "Explore", icon: Compass },
-  { label: "Smart Routes", icon: Navigation },
-  { label: "Alerts", icon: Bell },
+const slides = [
+  { eyebrow: "SCENARIO EXPLORATION", line1: "See how", line2: "conditions", line3: "can change", accent: "the picture.", copy: "Select a Bengaluru destination to see forecast times and rainfall context, separately from verified flood reports.", caption: "Urban water and landscape · Illustrative visual" },
+  { eyebrow: "LOCAL FLOOD CONTEXT", line1: "Understand", line2: "the places", line3: "that need", accent: "attention.", copy: "Explore mapped vulnerability locations and keep historical exposure separate from current incident reports.", caption: "Bengaluru urban landscape · Illustrative visual" },
+  { eyebrow: "ROUTE AWARENESS", line1: "Plan ahead", line2: "with a little", line3: "more local", accent: "context.", copy: "Compare journey options with available weather and verified incident information.", caption: "Urban roads and waterways · Illustrative visual" },
+  { eyebrow: "WEATHER INTELLIGENCE", line1: "Rainfall is", line2: "one part of", line3: "the bigger", accent: "picture.", copy: "Bring forecast context together with location history, terrain and infrastructure information.", caption: "Monsoon conditions · Illustrative visual" },
+  { eyebrow: "DECISION SUPPORT", line1: "Make room", line2: "for better", line3: "informed", accent: "decisions.", copy: "A clearer view of potential flood exposure can help people ask better questions before travelling.", caption: "Flood resilience · Illustrative visual" },
 ];
 
-function App() {
-  const [page, setPage] = useState<Page>("Overview");
-  const [mobileNav, setMobileNav] = useState(false);
-  const [query, setQuery] = useState("");
-
-  return (
-    <div className="app-shell">
-      <aside className={`sidebar ${mobileNav ? "sidebar-open" : ""}`}>
-        <div className="brand">
-          <div className="brand-mark"><Waves size={23} strokeWidth={2.2} /></div>
-          <div><div className="brand-name">AquaSentinel<span> AI</span></div><div className="brand-caption">URBAN FLOOD INTELLIGENCE</div></div>
-          <button className="icon-button mobile-close" onClick={() => setMobileNav(false)} aria-label="Close navigation"><X size={19}/></button>
-        </div>
-        <div className="workspace-label">WORKSPACE</div>
-        <nav className="side-nav" aria-label="Main navigation">
-          {navItems.map(({ label, icon: Icon }) => (
-            <button key={label} className={`nav-item ${page === label ? "active" : ""}`} onClick={() => { setPage(label); setMobileNav(false); }}>
-              <Icon size={18}/><span>{label}</span>{label === "Alerts" && <span className="nav-count">2</span>}
-            </button>
-          ))}
-        </nav>
-        <div className="sidebar-spacer"/>
-        <div className="city-card">
-          <div className="city-card-top"><span className="live-dot"/> SERVICE AREA</div>
-          <div className="city-name">Bengaluru, India</div>
-          <div className="city-sub">Karnataka · IST (UTC+5:30)</div>
-          <div className="city-rule"/>
-          <div className="coverage-row"><span>Coverage status</span><span className="coverage-value">Pilot area</span></div>
-        </div>
-        <div className="sidebar-footer"><div className="avatar">AS</div><div className="profile-copy"><strong>AquaSentinel</strong><span>Project workspace</span></div><ChevronDown size={15} className="muted-icon"/></div>
-      </aside>
-
-      {mobileNav && <button className="mobile-scrim" aria-label="Close menu" onClick={() => setMobileNav(false)}/>} 
-      <main className="main-area">
-        <header className="topbar">
-          <div className="topbar-left">
-            <button className="icon-button mobile-menu" onClick={() => setMobileNav(true)} aria-label="Open navigation"><Menu size={20}/></button>
-            <div className="breadcrumb">Workspace <span>/</span> <strong>{page}</strong></div>
-          </div>
-          <div className="topbar-right">
-            <div className="system-status"><span className="status-dot"/> Systems operational</div>
-            <button className="icon-button notification-button" aria-label="Notifications"><Bell size={18}/><i/></button>
-            <div className="top-avatar">AS</div>
-          </div>
-        </header>
-
-        <div className="page-content">
-          {page === "Overview" && <Overview onNavigate={setPage} />}
-          {page === "Explore" && <Explore query={query} setQuery={setQuery}/>} 
-          {page === "Smart Routes" && <Routes />}
-          {page === "Alerts" && <Alerts />}
-          <footer className="page-footer"><span>© 2026 AquaSentinel AI</span><span>Decision-support prototype · Not an official emergency warning service</span></footer>
-        </div>
-      </main>
-    </div>
-  );
+function FloodIllustration() {
+  return <svg viewBox="0 0 760 490" role="img" aria-label="Illustration of an urban neighbourhood beside floodwater" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stopColor="#cfe8e8"/><stop offset="1" stopColor="#f4f0df"/></linearGradient>
+      <linearGradient id="water" x2="0" y2="1"><stop stopColor="#8dbbb0"/><stop offset="1" stopColor="#4e8980"/></linearGradient>
+      <linearGradient id="land" x2="0" y2="1"><stop stopColor="#779a76"/><stop offset="1" stopColor="#405f4e"/></linearGradient>
+    </defs>
+    <rect width="760" height="490" fill="url(#sky)"/>
+    <circle cx="590" cy="90" r="48" fill="#fff9df" opacity=".65"/>
+    <path d="M0 240 Q120 190 240 230 T480 210 T760 220 V490 H0Z" fill="#759778"/>
+    <path d="M0 285 Q150 250 280 280 T520 260 T760 280 V490 H0Z" fill="url(#land)"/>
+    <g fill="#315d49"><circle cx="65" cy="220" r="56"/><circle cx="115" cy="215" r="44"/><circle cx="680" cy="205" r="68"/><circle cx="730" cy="235" r="58"/><circle cx="540" cy="218" r="36/></g>
+    <g fill="#e9e5d5" stroke="#a7a99a" strokeWidth="3"><path d="M255 190 350 130 450 190 V330 H255Z"/><path d="M365 215 445 165 520 215 V340 H365Z" fill="#e6e4d9"/><path d="M90 250 150 210 210 250 V335 H90Z" fill="#d9d7c9"/></g>
+    <g fill="#8e9c98"><rect x="280" y="220" width="22" height="32"/><rect x="322" y="220" width="22" height="32"/><rect x="390" y="245" width="24" height="34"/><rect x="438" y="245" width="24" height="34"/><rect x="115" y="272" width="20" height="26"/><rect x="165" y="272" width="20" height="26"/></g>
+    <path d="M0 340 Q100 305 190 345 T370 350 T560 330 T760 355 V490 H0Z" fill="url(#water)"/>
+    <path d="M0 370 Q140 340 250 380 T470 370 T760 385" fill="none" stroke="#c4e0d3" strokeWidth="5" opacity=".7"/>
+    <path d="M0 420 Q130 395 260 425 T500 420 T760 435" fill="none" stroke="#c4e0d3" strokeWidth="3" opacity=".5"/>
+    <g fill="#456f55"><circle cx="40" cy="325" r="32"/><circle cx="80" cy="315" r="24"/><circle cx="625" cy="315" r="34"/><circle cx="690" cy="320" r="40"/></g>
+    <path d="M0 465 Q180 435 330 465 T760 455 V490 H0Z" fill="#3c756d" opacity=".65"/>
+  </svg>;
 }
 
-function PageHeading({ eyebrow, title, description, action }: { eyebrow: string; title: string; description: string; action?: ReactNode }) {
-  return <div className="page-heading"><div><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p>{description}</p></div>{action && <div className="heading-action">{action}</div>}</div>;
+function MapIllustration() {
+  return <div className="map-art">
+    <svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMid slice" aria-label="Stylised Bengaluru street map preview">
+      <rect width="1200" height="430" fill="#edf1e7"/>
+      <g fill="#dce8d7"><path d="M0 0h260l-60 130H0z"/><path d="M890 0h310v160l-200-30z"/><path d="M0 310h240l80 120H0z"/><path d="M900 290h300v140H820z"/></g>
+      <g stroke="#fff" strokeWidth="13" fill="none" opacity=".95"><path d="M-20 95 1220 320"/><path d="M-20 360 1220 70"/><path d="M250 -20 610 470"/><path d="M760 -20 520 470"/><path d="M0 210h1200"/><path d="M410 0v430"/><path d="M980 0v430"/></g>
+      <g stroke="#d1d9cc" strokeWidth="2" fill="none"><path d="M0 95 1220 320"/><path d="M-20 360 1220 70"/><path d="M250 -20 610 470"/><path d="M760 -20 520 470"/><path d="M0 210h1200"/></g>
+      <path d="M0 280 Q150 180 280 250 T520 225 T780 265 T1200 185" fill="none" stroke="#a7c9c2" strokeWidth="20" opacity=".7"/>
+      <path d="M0 280 Q150 180 280 250 T520 225 T780 265 T1200 185" fill="none" stroke="#d1e5dc" strokeWidth="5"/>
+      <g fill="#748578" fontFamily="Arial" fontSize="18"><text x="510" y="185">BENGALURU</text><text x="190" y="92">Yelahanka</text><text x="930" y="125">Whitefield</text><text x="690" y="365">Electronic City</text><text x="315" y="350">Jayanagar</text></g>
+      <g><circle cx="570" cy="205" r="15" fill="#d5a35f" stroke="white" strokeWidth="6"/><circle cx="790" cy="270" r="15" fill="#d5a35f" stroke="white" strokeWidth="6"/><circle cx="360" cy="285" r="15" fill="#d5a35f" stroke="white" strokeWidth="6"/></g>
+    </svg>
+    <div className="map-note">Illustrative map preview · connect Bengaluru GIS layers for live locations</div>
+    <div className="map-zoom"><button aria-label="Zoom in">+</button><button aria-label="Zoom out">−</button></div>
+  </div>;
 }
 
-function Overview({ onNavigate }: { onNavigate: (page: Page) => void }) {
-  return <>
-    <PageHeading eyebrow="MONDAY, 14 DECEMBER 2026" title="Bengaluru overview" description="A clear view of rainfall conditions, vulnerable locations and route awareness." action={<button className="button button-secondary" onClick={() => onNavigate("Explore")}><MapPin size={16}/> Explore locations</button>}/>
-    <div className="notice notice-info"><div className="notice-icon"><ShieldCheck size={18}/></div><div><strong>Prototype data environment</strong><span>Live risk predictions are not connected yet. Values below are interface placeholders and must not be used for travel or emergency decisions.</span></div><span className="notice-tag">PREVIEW</span></div>
-    <section className="metric-grid">
-      <Metric icon={CloudRain} label="Rainfall · next 6 hours" value="—" note="Awaiting weather connection" tone="blue"/>
-      <Metric icon={MapPin} label="Mapped vulnerable places" value="~200" note="Static inventory · not live incidents" tone="teal"/>
-      <Metric icon={Activity} label="Verified active incidents" value="—" note="No live incident feed connected" tone="amber"/>
-      <Metric icon={Bell} label="Your saved alerts" value="0" note="Alerts will appear here" tone="violet"/>
-    </section>
-    <section className="dashboard-grid">
-      <div className="panel map-panel">
-        <div className="panel-header"><div><h2>Bengaluru risk map</h2><p>Geographic overview · data connection pending</p></div><button className="text-button" onClick={() => onNavigate("Explore")}>Explore map <ExternalLink size={14}/></button></div>
-        <div className="map-preview">
-          <div className="map-grid-lines"/>
-          <svg className="map-river" viewBox="0 0 700 390" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 280 C100 210 110 320 220 245 S340 100 420 170 S540 290 720 105" /><path d="M-20 292 C100 222 110 332 220 257 S340 112 420 182 S540 302 720 117"/></svg>
-          <div className="map-road road-one"/><div className="map-road road-two"/><div className="map-road road-three"/>
-          <div className="map-label label-center">BENGALURU</div><div className="map-label label-north">YELAHANKA</div><div className="map-label label-east">WHITEFIELD</div><div className="map-label label-south">ELECTRONIC CITY</div>
-          <div className="map-pin pin-a"><span/></div><div className="map-pin pin-b"><span/></div><div className="map-pin pin-c"><span/></div>
-          <div className="map-attribution">Illustrative map preview · not live GIS data</div>
-          <div className="map-legend"><span><i className="legend-dot blue-dot"/> Area</span><span><i className="legend-dot gray-dot"/> Map preview</span></div>
-        </div>
-        <div className="map-bottom"><span><MapPin size={15}/> Bengaluru service area</span><span className="muted-text">Live map layers will be connected in a later phase</span></div>
+export default function App() {
+  const [slide, setSlide] = useState(2);
+  const [dark, setDark] = useState(false);
+  const [mobileMenu, setMobileMenu] = useState(false);
+  const [origin, setOrigin] = useState("");
+  const [destination, setDestination] = useState("");
+  const [expanded, setExpanded] = useState(0);
+  const [emergencyOpen, setEmergencyOpen] = useState(false);
+  const active = slides[slide];
+
+  const scrollTo = (id: string) => { document.getElementById(id)?.scrollIntoView({ behavior: "smooth" }); setMobileMenu(false); };
+
+  return <div className={dark ? "site dark" : "site"}>
+    <header className="site-header">
+      <a className="wordmark" href="#home" aria-label="AquaSentinel AI home"><span className="logo-mark"><Waves size={23}/></span><span className="wordmark-copy"><strong>AquaSentinel</strong><small>URBAN FLOOD INTELLIGENCE</small></span></a>
+      <button className="mobile-nav-toggle" onClick={() => setMobileMenu(!mobileMenu)} aria-label="Toggle navigation">{mobileMenu ? <X/> : <Menu/>}</button>
+      <nav className={mobileMenu ? "main-nav nav-open" : "main-nav"}>
+        <button onClick={() => scrollTo("explore")}>Explore</button>
+        <button onClick={() => scrollTo("alerts")}>Smart Alerts</button>
+        <button onClick={() => scrollTo("about")}>About</button>
+      </nav>
+      <div className="header-actions">
+        <div className="theme-switch"><button className={!dark ? "selected" : ""} onClick={() => setDark(false)}>Light Mode</button><button className={dark ? "selected" : ""} onClick={() => setDark(true)}>Dark Mode</button></div>
+        <button className="emergency-button" onClick={() => setEmergencyOpen(true)}><ShieldAlert size={17}/> Emergency Mode</button>
+        <button className="profile-button" aria-label="Profile"><span>AS</span></button>
       </div>
-      <div className="right-stack">
-        <div className="panel weather-panel">
-          <div className="panel-header"><div><h2>Weather snapshot</h2><p>Forecast connection pending</p></div><div className="weather-icon"><CloudRain size={21}/></div></div>
-          <div className="weather-empty"><div className="weather-value">—<small>°C</small></div><div><strong>Awaiting forecast</strong><span>Connect weather service to display current conditions.</span></div></div>
-          <div className="weather-details"><div><Droplets size={16}/><span>Precipitation</span><strong>—</strong></div><div><Wind size={16}/><span>Wind speed</span><strong>—</strong></div></div>
-        </div>
-        <div className="panel readiness-panel">
-          <div className="panel-header"><div><h2>Platform readiness</h2><p>Frontend development status</p></div><span className="soft-pill">IN PROGRESS</span></div>
-          <div className="readiness-list"><Readiness label="Dashboard interface" status="Ready" good/><Readiness label="Bengaluru map layer" status="Pending"/><Readiness label="Weather integration" status="Pending"/><Readiness label="ML risk predictions" status="Planned"/></div>
-          <button className="button button-light full-button" onClick={() => onNavigate("Smart Routes")}>Open route planner <Navigation size={15}/></button>
-        </div>
-      </div>
-    </section>
-    <section className="panel activity-panel">
-      <div className="panel-header"><div><h2>Flood intelligence feed</h2><p>Verified incident updates will be listed here.</p></div><span className="soft-pill neutral-pill">NO LIVE FEED</span></div>
-      <div className="empty-state"><div className="empty-icon"><Waves size={21}/></div><div><strong>No verified updates to display</strong><span>This does not mean that all roads or locations are flood-free.</span></div></div>
-    </section>
-  </>;
-}
+    </header>
 
-function Metric({ icon: Icon, label, value, note, tone }: { icon: LucideIcon; label: string; value: string; note: string; tone: string }) {
-  return <div className="metric-card"><div className="metric-top"><span>{label}</span><div className={`metric-icon ${tone}`}><Icon size={18}/></div></div><div className="metric-value">{value}</div><div className="metric-note">{note}</div></div>;
+    <main id="home">
+      <section className="hero-section page-width">
+        <div className="hero-copy">
+          <div className="eyebrow"><i/> {active.eyebrow}</div>
+          <h1>{active.line1}<br/>{active.line2}<br/>{active.line3}<br/><em>{active.accent}</em></h1>
+          <p>{active.copy}</p>
+          <div className="hero-actions"><button className="primary-button" onClick={() => scrollTo("explore")}>Explore flood locations <ArrowRight size={18}/></button><button className="secondary-button" onClick={() => scrollTo("about")}>How it works <ArrowDownRight size={17}/></button></div>
+          <div className="hero-rule"/>
+          <div className="hero-footnote"><span>01</span><span>BUILT FOR BENGALURU</span><span>·</span><span>DECISION SUPPORT, NOT AN EMERGENCY SERVICE</span></div>
+        </div>
+        <div className="hero-visual-card">
+          <div className="hero-image"><FloodIllustration/><div className="image-chip"><span/> FLOOD RESILIENCE IN FOCUS</div></div>
+          <div className="image-caption"><span>{active.caption}</span><span>Illustrative visual</span></div>
+          <div className="carousel-controls"><div className="carousel-bars">{slides.map((s,i)=><button key={s.eyebrow} className={i===slide?"current":""} onClick={()=>setSlide(i)} aria-label={`Show slide ${i+1}`}/>)}</div><span className="slide-count">0{slide+1} <i>/</i> 05</span><button className="round-control" onClick={()=>setSlide((slide+4)%5)} aria-label="Previous slide"><ChevronLeft size={19}/></button><button className="round-control" onClick={()=>setSlide((slide+1)%5)} aria-label="Next slide"><ChevronRight size={19}/></button></div>
+        </div>
+      </section>
+
+      <section className="route-section page-width" id="explore">
+        <div className="section-intro"><div className="eyebrow">BENGALURU FLOOD INTELLIGENCE</div><h2>Plan a route with <em>local context.</em></h2><p>Select a Bengaluru source and an inventory-backed destination to review current forecast context and route information.</p></div>
+        <div className="route-card">
+          <div className="route-card-heading"><div><div className="eyebrow">FLOOD INTELLIGENCE</div><h3>Bengaluru route planner</h3><p>Choose an origin and an inventory destination. Vulnerability points are not current incident reports.</p></div><span className="service-pill">Bengaluru service area</span></div>
+          <div className="route-fields">
+            <label>Source (Bengaluru only)<div className="input-wrap"><MapPin size={16}/><input value={origin} onChange={e=>setOrigin(e.target.value)} placeholder="Enter or select a starting location"/></div></label>
+            <label>Destination (flood-prone inventory only)<div className="input-wrap"><MapPin size={16}/><select value={destination} onChange={e=>setDestination(e.target.value)}><option value="">Connect inventory to load destinations</option><option value="Bellandur">Bellandur · preview only</option><option value="Marathahalli">Marathahalli · preview only</option><option value="HSR Layout">HSR Layout · preview only</option></select></div></label>
+            <button className="find-route-button" disabled={!origin.trim() || !destination}>Find route <Navigation size={15}/></button>
+          </div>
+          <p className="map-instruction">The map shows vulnerability points and routes. Live map selection and route comparison will be enabled when the GIS and routing services are connected.</p>
+          <div className="data-warning">Flood location inventory and route services are not connected in this frontend preview.</div>
+          <MapIllustration/>
+          <div className="map-legend"><span><i className="legend amber"/> Vulnerability inventory</span><span><i className="legend coral"/> Active verified incident</span><span><i className="legend blue"/> Historical</span><span><i className="legend violet"/> Modelled risk</span><span><i className="legend green"/> Origin</span><span><i className="legend cyan"/> Destination</span><span><i className="legend route"/> Route</span></div>
+          <div className="route-insights">
+            <div className="insight-card"><div className="eyebrow"><CloudDrizzle size={14}/> ILLUSTRATIVE EVENING OUTLOOK</div><div className="empty-insight">Weather forecast will appear after connecting the weather service.</div></div>
+            <div className="insight-card"><div className="eyebrow">DESTINATION RISK</div><div className="empty-insight">Select a flood-vulnerable inventory destination to view its assessment. Model predictions are not available yet.</div></div>
+          </div>
+          <div className="safety-panel" id="alerts">
+            <h3>What should I do?</h3>
+            {[
+              {icon:<CarFront size={17}/>,title:"Move vehicles away from low-lying parking",desc:"If authorities issue a local flood warning, move vehicles only when safe. Never drive or walk through floodwater.",more:"Do not enter rising water to retrieve a vehicle. This app does not have verified parking-site closure data."},
+              {icon:<ArrowDownRight size={17}/>,title:"Avoid driving through floodwater",desc:"Turn around when water covers the road or its depth is uncertain.",more:"Even shallow moving water can be dangerous. Follow road closures and instructions from local authorities."},
+              {icon:<Compass size={17}/>,title:"Choose a route using official updates",desc:"Check road closures and emergency updates before travelling.",more:"Use official government and disaster-management channels. A route without a mapped hazard is not confirmed safe."}
+            ].map((item,i)=><div className={expanded===i?"safety-item expanded":"safety-item"} key={item.title}><button onClick={()=>setExpanded(expanded===i?-1:i)}><span className={`safety-icon safety-${i}`}>{item.icon}</span><span className="safety-copy"><strong>{item.title}</strong><small>{item.desc}</small>{expanded===i&&<span className="safety-more">{item.more}</span>}</span><ChevronDown size={17} className="safety-chevron"/></button></div>)}
+            <div className="immediate-danger"><strong>Immediate danger?</strong><span>Contact local emergency services and follow official government and disaster-management guidance.</span></div>
+          </div>
+          <p className="route-disclaimer">Risk-aware routing only, not a safety guarantee. Locations without reports are not verified safe. Follow official emergency guidance. Data refresh: frontend preview only.</p>
+        </div>
+      </section>
+
+      <section className="about-section page-width" id="about">
+        <div className="about-rule"/>
+        <div className="eyebrow">ABOUT AQUASENTINEL AI</div>
+        <h2>A clearer view of local flood<br/>risk.</h2>
+        <p className="about-copy">AquaSentinel AI is being designed to help people explore urban flood exposure, understand potential waterlogging hotspots, and compare routes using weather, geospatial and verified incident context.</p>
+        <div className="about-cards">
+          <article><MapPin size={19}/><h3>Explore locations</h3><p>Browse source-backed flood-vulnerability locations and understand their geographic context.</p></article>
+          <article><Compass size={19}/><h3>Compare routes</h3><p>Review journey options with available routing information and relevant flood exposure context.</p></article>
+          <article><CloudDrizzle size={19}/><h3>Check forecast context</h3><p>See provider-returned weather information for a selected destination. Rainfall does not prove flooding.</p></article>
+        </div>
+        <div className="disclaimer-strip"><ShieldCheck size={17}/><span><strong>Decision support, not an emergency service.</strong> Model predictions require validation. Inventory locations are not current flood reports, and route candidates cannot confirm road safety.</span></div>
+      </section>
+    </main>
+
+    <footer className="site-footer page-width">
+      <div className="footer-columns"><div><h4>System</h4><a href="#about">About AquaSentinel</a><a href="#explore">Explore flood inventory</a><a href="#about">How it works</a></div><div><h4>Intelligence</h4><a href="#explore">Risk indicators</a><a href="#explore">Route comparison</a><a href="#alerts">Safety guidance</a></div><div><h4>Workspace</h4><a href="#home">Open dashboard</a><a href="#explore">Route planner</a><a href="#alerts">Smart alerts</a></div></div>
+      <div className="footer-bottom"><a className="footer-brand" href="#home"><Waves size={19}/><strong>AquaSentinel AI</strong><span>A clearer view of local flood risk.</span></a><span>© 2026 AquaSentinel AI · Bengaluru pilot</span></div>
+    </footer>
+
+    {emergencyOpen&&<div className="modal-backdrop" role="presentation" onClick={()=>setEmergencyOpen(false)}><div className="emergency-modal" role="dialog" aria-modal="true" aria-labelledby="emergency-title" onClick={e=>e.stopPropagation()}><button className="modal-close" onClick={()=>setEmergencyOpen(false)} aria-label="Close"><X size={18}/></button><div className="modal-symbol"><ShieldAlert size={24}/></div><div className="eyebrow">EMERGENCY GUIDANCE</div><h2 id="emergency-title">Your safety comes first.</h2><p>AquaSentinel AI is not an emergency response service. In immediate danger, contact local emergency services and follow official instructions.</p><a className="emergency-call" href="tel:112">Call 112 <ExternalLink size={15}/></a><p className="modal-foot">Do not walk or drive through floodwater. Move to higher ground if it is safe to do so.</p></div></div>}
+  </div>;
 }
-function Readiness({ label, status, good }: { label: string; status: string; good?: boolean }) {
-  return <div className="readiness-item"><span className={`readiness-bullet ${good ? "good" : ""}`}/><span>{label}</span><strong className={good ? "ready-text" : ""}>{status}</strong></div>;
-}
-function Explore({ query, setQuery }: { query: string; setQuery: (value: string) => void }) {
-  return <><PageHeading eyebrow="LOCATION INTELLIGENCE" title="Explore Bengaluru" description="Search mapped flood-vulnerable locations and inspect their geographic context."/><div className="panel explore-panel"><div className="search-box"><Search size={18}/><input value={query} onChange={e => setQuery(e.target.value)} placeholder="Search by location, ward or area…" aria-label="Search locations"/><kbd>⌘ K</kbd></div><div className="empty-state explore-empty"><div className="empty-icon"><MapPin size={21}/></div><div><strong>Location search will be connected next</strong><span>The existing Bengaluru vulnerability inventory will populate this page after the data API is integrated.</span></div></div></div></>;
-}
-function Routes() {
-  return <><PageHeading eyebrow="JOURNEY AWARENESS" title="Smart route planner" description="Compare journeys with location-specific flood exposure information."/><div className="route-layout"><div className="panel route-form"><h2>Plan your journey</h2><p className="panel-description">Choose your starting point and destination in Bengaluru.</p><label className="field-label">FROM</label><div className="field"><span className="origin-dot"/><input placeholder="Enter starting location"/></div><label className="field-label">TO</label><div className="field"><span className="destination-pin"><MapPin size={16}/></span><input placeholder="Enter destination"/></div><label className="field-label">TRAVEL MODE</label><div className="mode-select"><Navigation size={16}/> Driving <ChevronDown size={16}/></div><button className="button button-primary full-button" disabled>Compare routes <ArrowUpRight size={16}/></button><p className="disabled-note">Route comparison will be enabled after routing and risk APIs are connected.</p></div><div className="panel route-map"><div className="route-map-placeholder"><Compass size={34}/><strong>Route map preview</strong><span>Map and route alternatives will appear here.</span></div></div></div></>;
-}
-function Alerts() {
-  return <><PageHeading eyebrow="PROACTIVE AWARENESS" title="Smart alerts" description="Set up location-based rainfall and flood-risk notifications." action={<button className="button button-primary" disabled><Bell size={16}/> Create alert</button>}/><div className="panel alerts-empty"><div className="empty-icon"><Bell size={21}/></div><h2>No alerts configured</h2><p>Your saved locations and alert thresholds will appear here once the alerts service is connected.</p><span className="soft-pill">ALERT ENGINE PLANNED</span></div></>;
-}
-export default App;
