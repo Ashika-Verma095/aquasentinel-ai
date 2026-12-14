@@ -2,7 +2,7 @@ import { useState } from "react";
 import {
   ArrowDownRight, ArrowLeft, ArrowRight, ArrowUpRight, Bell, CarFront,
   Check, ChevronDown, ChevronLeft, ChevronRight, CloudDrizzle, Compass,
-  Droplets, ExternalLink, MapPin, Menu, Navigation, ShieldAlert, ShieldCheck,
+  Droplets, ExternalLink, MapPin, Menu, Navigation, PhoneCall, ShieldAlert, ShieldCheck,
   Waves, Wind, X
 } from "lucide-react";
 
@@ -147,6 +147,29 @@ export default function App() {
       <div className="footer-bottom"><a className="footer-brand" href="#home"><Waves size={19}/><strong>AquaSentinel AI</strong><span>A clearer view of local flood risk.</span></a><span>© 2026 AquaSentinel AI · Bengaluru pilot</span></div>
     </footer>
 
-    {emergencyOpen&&<div className="modal-backdrop" role="presentation" onClick={()=>setEmergencyOpen(false)}><div className="emergency-modal" role="dialog" aria-modal="true" aria-labelledby="emergency-title" onClick={e=>e.stopPropagation()}><button className="modal-close" onClick={()=>setEmergencyOpen(false)} aria-label="Close"><X size={18}/></button><div className="modal-symbol"><ShieldAlert size={24}/></div><div className="eyebrow">EMERGENCY GUIDANCE</div><h2 id="emergency-title">Your safety comes first.</h2><p>AquaSentinel AI is not an emergency response service. In immediate danger, contact local emergency services and follow official instructions.</p><a className="emergency-call" href="tel:112">Call 112 <ExternalLink size={15}/></a><p className="modal-foot">Do not walk or drive through floodwater. Move to higher ground if it is safe to do so.</p></div></div>}
+    {emergencyOpen&&<div className="modal-backdrop emergency-backdrop" role="presentation" onClick={()=>setEmergencyOpen(false)}><div className="emergency-modal" role="dialog" aria-modal="true" aria-labelledby="emergency-title" onClick={e=>e.stopPropagation()}>
+      <div className="emergency-modal-header"><div className="emergency-title-wrap"><div className="emergency-badge"><ShieldAlert size={23}/></div><div><div className="eyebrow">AQUASENTINEL AI · QUICK SAFETY GUIDE</div><h2 id="emergency-title">Emergency Mode</h2></div></div><button className="exit-emergency" onClick={()=>setEmergencyOpen(false)}><X size={17}/> Exit Emergency Mode</button></div>
+      <div className="emergency-modal-scroll">
+        <div className="emergency-warning"><strong>If you are in immediate danger, call emergency services.</strong> Follow instructions from local authorities. AquaSentinel AI is not an emergency service and does not replace official guidance.</div>
+        <div className="emergency-content-grid">
+          <section className="emergency-card emergency-steps"><h3>Do these things first</h3>
+            {[
+              "If water is rising rapidly, move to higher ground and follow official evacuation instructions.",
+              "Never walk, swim, or drive through floodwater.",
+              "Stay away from drains, underpasses, submerged electrical equipment, and downed power lines.",
+              "If trapped by rising water, contact local emergency services and follow their instructions.",
+              "Do not enter floodwater to rescue another person. Seek trained emergency responders.",
+              "If driving, turn around rather than entering a flooded road when it is safe to do so."
+            ].map((tip,i)=><div className="emergency-step" key={i}><span>{i+1}</span><p>{tip}</p></div>)}
+          </section>
+          <div className="emergency-side">
+            <section className="emergency-card contact-card"><h3>Emergency contacts</h3><p>India's Emergency Response Support System (ERSS)</p><a className="emergency-call" href="tel:112"><PhoneCall size={19}/><span>Call emergency services<strong>112</strong></span></a><a className="official-link" href="https://112.gov.in/" target="_blank" rel="noreferrer">Official 112 information <ExternalLink size={14}/></a></section>
+            <section className="emergency-card official-card"><h3>Official updates</h3><a className="official-link" href="https://sachet.ndma.gov.in/" target="_blank" rel="noreferrer">NDMA SACHET alerts <ExternalLink size={14}/></a><a className="official-link" href="https://ksndmc.org/" target="_blank" rel="noreferrer">Karnataka State Disaster Management / Monitoring <ExternalLink size={14}/></a><p className="official-note">Official websites need an internet connection. If a link is unavailable, use your local authority's verified channels.</p></section>
+          </div>
+        </div>
+        <section className="emergency-card selected-data"><h3>Your selected location and data</h3><div className="selected-data-grid"><div><strong>Selected source:</strong> {origin.trim()||"No source selected"}</div><div><strong>Selected destination:</strong> {destination||"No destination selected"}</div></div><p>Live weather, incident and route data will appear here when the relevant services are connected.</p></section>
+      </div>
+      <div className="emergency-modal-footer"><small>In immediate danger? Call <a href="tel:112">112</a> and follow official responder instructions.</small><button className="return-button" onClick={()=>setEmergencyOpen(false)}><ArrowLeft size={16}/> Return to AquaSentinel AI</button></div>
+    </div></div>}
   </div>;
 }
