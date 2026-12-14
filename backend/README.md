@@ -25,6 +25,7 @@ uvicorn app.main:app --reload --port 8000
 
 API documentation: http://localhost:8000/docs
 Health check: http://localhost:8000/api/v1/health
+Inventory API: http://localhost:8000/api/v1/inventory/locations (currently returns an explicit not-yet-imported state)
 
 Run tests from the backend directory:
 
