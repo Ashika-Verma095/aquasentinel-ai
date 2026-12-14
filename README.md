@@ -6,7 +6,18 @@ AquaSentinel AI is an urban flood intelligence project initially focused on Beng
 
 ## Frontend
 
-The initial frontend foundation uses React, TypeScript and Vite. The current interface is a light, minimal dashboard shell with Overview, Explore, Smart Routes and Alerts sections.
+The frontend uses React, TypeScript and Vite, with a light editorial visual direction inspired by clean civic-information interfaces.
+
+### Current experience
+
+- Sticky top navigation with AquaSentinel AI branding
+- Light/dark theme switch
+- Responsive hero section with an illustrative flood-landscape visual and carousel controls
+- Bengaluru route-planner presentation with a clearly labelled illustrative map
+- Forecast and destination-risk placeholders
+- Expandable flood-safety guidance
+- About section and footer
+- Emergency guidance modal with the India emergency number 112
 
 ### Run locally
 
@@ -21,16 +32,15 @@ Build for production:
 npm run build
 ```
 
-## Current implementation status
+## Integration status
 
-- [x] Light, minimal visual foundation
-- [x] Responsive navigation and page shell
-- [x] Overview dashboard layout
-- [x] Explore, Smart Routes and Alerts page shells
-- [ ] Live map and geospatial layers
-- [ ] Weather API integration
-- [ ] Backend prediction integration
-- [ ] Route risk assessment
-- [ ] Verified incident feed
+The current interface is a frontend prototype. The map is illustrative; the weather, inventory, incident, route and ML prediction services are not connected in this branch. Placeholder content is labelled and must not be used as a live flood warning or route-safety assessment.
 
-**Important:** The current dashboard intentionally labels preview content and placeholder values. It does not provide live flood predictions or emergency warnings.
+## Planned next steps
+
+- Connect the Bengaluru service-area and flood-vulnerability inventory APIs
+- Add real interactive map layers and source attribution
+- Connect weather forecast data
+- Connect route comparison and destination assessment
+- Add verified incident reporting and alert workflows
+- Integrate a validated ML prediction service
