@@ -260,6 +260,7 @@ export default function App() {
             Explore
           </button>
           <button onClick={() => scrollTo("alerts")}>Smart Alerts</button>
+          <button onClick={() => scrollTo("safety-guidance")}>Safety Guidance</button>
           <button onClick={() => scrollTo("about")}>About</button>
         </nav>
 
@@ -774,6 +775,51 @@ export default function App() {
                   without reports are not verified safe. Follow official
                   emergency guidance.
                 </p>
+              </div>
+            </section>
+
+            <section className="safety-guidance-section page-width" id="safety-guidance">
+              <div className="safety-guidance-intro">
+                <div className="eyebrow">PRACTICAL FLOOD PREPAREDNESS</div>
+                <h2>Safety guidance for <em>high water.</em></h2>
+                <p>Use official alerts and local authority instructions first. These steps are general preparedness guidance, not live incident information.</p>
+              </div>
+
+              <div className="safety-guidance-grid">
+                <article className="safety-guidance-card">
+                  <span className="safety-guidance-step">01 · PREPARE</span>
+                  <h3>Get ready before flooding</h3>
+                  <ul>
+                    <li>Keep drinking water, essential medicines, a torch and emergency contacts ready.</li>
+                    <li>Store important documents in a waterproof bag and move valuables to a higher level.</li>
+                    <li>Follow official local weather and evacuation updates.</li>
+                  </ul>
+                </article>
+                <article className="safety-guidance-card">
+                  <span className="safety-guidance-step">02 · DURING</span>
+                  <h3>Move away from floodwater</h3>
+                  <ul>
+                    <li>Move to higher ground and evacuate promptly when authorities instruct you to leave.</li>
+                    <li>Do not walk, swim or drive through floodwater. Keep children away from it.</li>
+                    <li>Avoid electrical equipment and downed wires in wet areas.</li>
+                  </ul>
+                </article>
+                <article className="safety-guidance-card">
+                  <span className="safety-guidance-step">03 · AFTER</span>
+                  <h3>Return only when it is cleared</h3>
+                  <ul>
+                    <li>Wait for official permission before returning to an affected area.</li>
+                    <li>Do not use electrical appliances until they have been checked.</li>
+                    <li>Use safe drinking water and clean affected areas carefully.</li>
+                  </ul>
+                </article>
+              </div>
+
+              <div className="safety-guidance-footer">
+                <p><strong>Immediate danger?</strong> Call 112 and follow emergency responders’ instructions.</p>
+                <a href="https://ndrf.gov.in/sites/default/files/English%20CAP.pdf" target="_blank" rel="noreferrer">
+                  Read NDRF flood preparedness guidance <ExternalLink size={14} />
+                </a>
               </div>
             </section>
 
