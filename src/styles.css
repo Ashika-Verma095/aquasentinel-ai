@@ -208,3 +208,7 @@
  .safety-guidance-card{padding:17px}
  .safety-guidance-footer{align-items:flex-start;flex-direction:column}
 }
+
+@media(max-width:640px){
+ .main-nav.nav-open{flex-wrap:wrap;gap:9px 14px}
+}
