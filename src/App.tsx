@@ -390,6 +390,54 @@ export default function App() {
 
                 <FloodMap locations={filteredLocations} />
 
+                <section className="data-transparency" aria-labelledby="data-transparency-title">
+                  <div className="data-transparency-heading">
+                    <div>
+                      <span className="eyebrow">DATA STATUS</span>
+                      <h2 id="data-transparency-title">What these signals mean</h2>
+                    </div>
+                    <p>Each source is shown separately so reference data is never mistaken for a live warning.</p>
+                  </div>
+                  <div className="data-status-grid">
+                    <article className="data-status-card reference-data">
+                      <span className="data-status-marker" aria-hidden="true" />
+                      <div>
+                        <span className="data-status-label">Historical reference</span>
+                        <h3>Mapped vulnerability locations</h3>
+                        <p>BBMP / KSRSAC reference points identify low-lying and flood-prone locations. They do not indicate flooding now.</p>
+                        <small className="data-status-state">Inventory connected · {locations.length} locations</small>
+                      </div>
+                    </article>
+                    <article className="data-status-card incident-data">
+                      <span className="data-status-marker" aria-hidden="true" />
+                      <div>
+                        <span className="data-status-label">Verified incidents</span>
+                        <h3>Active flood reports</h3>
+                        <p>No verified incident feed is connected. This page does not show active flood incidents or road closures.</p>
+                        <small className="data-status-state">Feed not connected</small>
+                      </div>
+                    </article>
+                    <article className="data-status-card forecast-data">
+                      <span className="data-status-marker" aria-hidden="true" />
+                      <div>
+                        <span className="data-status-label">Weather forecasts</span>
+                        <h3>Provider forecast</h3>
+                        <p>Forecast data is separate from the vulnerability inventory and is not available in this view yet.</p>
+                        <small className="data-status-state">Forecast feed not connected</small>
+                      </div>
+                    </article>
+                    <article className="data-status-card model-data">
+                      <span className="data-status-marker" aria-hidden="true" />
+                      <div>
+                        <span className="data-status-label">Modelled risk</span>
+                        <h3>Flood risk estimate</h3>
+                        <p>No validated flood-risk model output is connected. Reference locations are not model predictions.</p>
+                        <small className="data-status-state">Model not connected</small>
+                      </div>
+                    </article>
+                  </div>
+                </section>
+
                 <div className="inventory-results">
                   <div className="inventory-results-heading">
                     <div>
