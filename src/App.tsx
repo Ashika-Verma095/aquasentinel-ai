@@ -123,6 +123,7 @@ export default function App() {
   const [slide, setSlide] = useState(2);
   const [page, setPage] = useState<"home" | "explore">("home");
   const [locationSearch, setLocationSearch] = useState("");
+  const [selectedMapLocationId, setSelectedMapLocationId] = useState("");
   const [dark, setDark] = useState(false);
   const [mobileMenu, setMobileMenu] = useState(false);
   const [origin, setOrigin] = useState("");
@@ -187,6 +188,10 @@ export default function App() {
 
   const selectedDestination = locations.find(
     (location) => location.id === destination
+  );
+
+  const selectedMapLocation = filteredLocations.find(
+    (location) => location.id === selectedMapLocationId
   );
 
   const lowLyingCount = locations.filter((location) =>
@@ -314,7 +319,10 @@ export default function App() {
                   <MapPin size={18} />
                   <input
                     value={locationSearch}
-                    onChange={(e) => setLocationSearch(e.target.value)}
+                    onChange={(e) => {
+                      setLocationSearch(e.target.value);
+                      setSelectedMapLocationId("");
+                    }}
                     placeholder="Search by location or vulnerability type"
                   />
                 </div>
@@ -384,29 +392,58 @@ export default function App() {
 
                 <div className="inventory-results">
                   <div className="inventory-results-heading">
-                    <h2>Mapped locations</h2>
-                    <span>{filteredLocations.length} results</span>
+                    <div>
+                      <h2>Mapped locations</h2>
+                      <span>{filteredLocations.length} results</span>
+                    </div>
                   </div>
 
                   {filteredLocations.length > 0 ? (
-                    filteredLocations.map((location) => (
-                      <article
-                        className="inventory-result-card"
-                        key={location.id}
-                      >
-                        <div className="inventory-result-main">
-                          <strong>{location.name}</strong>
-                          <span>{location.vulnerability_type}</span>
-                          <small>
-                            {location.latitude.toFixed(5)},{" "}
-                            {location.longitude.toFixed(5)}
-                          </small>
+                    <>
+                      <label className="mapped-location-picker">
+                        <span>Select a mapped location</span>
+                        <div className="mapped-location-select-wrap">
+                          <MapPin size={18} aria-hidden="true" />
+                          <select
+                            value={selectedMapLocationId}
+                            onChange={(e) => setSelectedMapLocationId(e.target.value)}
+                            aria-label="Select a mapped location"
+                          >
+                            <option value="">Choose from {filteredLocations.length} locations</option>
+                            {filteredLocations.map((location) => (
+                              <option key={location.id} value={location.id}>
+                                {location.name} — {location.vulnerability_type}
+                              </option>
+                            ))}
+                          </select>
+                          <ChevronDown size={17} aria-hidden="true" />
                         </div>
-                        <span className="inventory-source-label">
-                          BBMP / KSRSAC
-                        </span>
-                      </article>
-                    ))
+                        <small>
+                          Choose one location to view its mapped details.
+                        </small>
+                      </label>
+
+                      {selectedMapLocation && (
+                        <article className="mapped-location-detail">
+                          <div className="mapped-location-detail-heading">
+                            <div>
+                              <strong>{selectedMapLocation.name}</strong>
+                              <span>{selectedMapLocation.vulnerability_type}</span>
+                            </div>
+                            <span className="inventory-source-label">
+                              {selectedMapLocation.provenance.source_publisher || "BBMP / KSRSAC"}
+                            </span>
+                          </div>
+                          <div className="mapped-location-coordinates">
+                            <MapPin size={15} />
+                            <span>
+                              {selectedMapLocation.latitude.toFixed(5)},{" "}
+                              {selectedMapLocation.longitude.toFixed(5)}
+                            </span>
+                          </div>
+                        </article>
+                      )}
+                    </>
                   ) : (
                     <div className="inventory-status-card">
                       <div className="inventory-status-copy">
